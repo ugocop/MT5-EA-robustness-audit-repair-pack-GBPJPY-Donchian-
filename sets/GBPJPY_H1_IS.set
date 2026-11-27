@@ -1,0 +1,20 @@
+; GBPJPY_Donchian_Repaired - in-sample set file
+; IS window 2025.06.01-2025.12.31, GBPJPY H1, every tick based on real ticks (100% real), deposit 10000 USD, MetaQuotes-Demo
+; Declared grid: InpDonchianPeriod 20/30/40, InpSlAtrMult 1.5/2.0/2.5, InpRR 1.0/1.5/2.0 (27 passes)
+; Selection rule: highest IS net result. All other inputs fixed at the values below.
+; InpServerGmtOffset=-2 matches a GMT+2 (EET) server in winter; see README for the DST note.
+InpMagic=20261127
+InpDonchianPeriod=20
+InpAtrPeriod=14
+InpSlAtrMult=2.5
+InpRR=1.0
+InpRiskPercent=0.5
+InpDailyLossPercent=2.0
+InpMaxTradesPerDay=3
+InpMaxSpreadPoints=40
+InpServerGmtOffset=-2
+InpUseSession=true
+InpSessionStart=07:00
+InpSessionEnd=16:00
+InpFridayNoNew=16:00
+InpFridayClose=16:30

@@ -1,0 +1,992 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+  <head>
+    <title>Strategy Tester Report</title>
+    <meta name="generator" content="strategy tester">
+    <style type="text/css">
+    <!--
+    @media screen {
+      td { font: 8pt  Tahoma,Arial; }
+      th { font: 10pt Tahoma,Arial; }
+    }
+    @media print {
+      td { font: 7pt Tahoma,Arial; }
+      th { font: 9pt Tahoma,Arial; }
+    }
+    .msdate { mso-number-format:"General Date"; }
+    .mspt   { mso-number-format:\#\,\#\#0\.00;  }
+    body {margin:1px;}
+    //-->
+    </style>
+  </head>
+<body>
+<div align="center">
+<table cellspacing="1" cellpadding="3" border="0">
+   <tr align="center">
+      <td colspan="13"><div style="font: 14pt Tahoma"><b>Strategy Tester Report</b><br></div></td>
+   </tr>
+   <tr align="center">
+      <td colspan="13"><div style="font: 10pt Tahoma"><b>MetaQuotes-Demo (Build 6361)</b><br></div></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+    </tr>
+   <tr>
+      <td colspan="13" align="center"><div style="font: 10pt Tahoma"><b>Settings</b></div></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Expert:</td>
+      <td nowrap colspan="10" align="left"><b>GBPJPY_Donchian_Repaired</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Symbol:</td>
+      <td nowrap colspan="10" align="left"><b>GBPJPY</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Period:</td>
+      <td nowrap colspan="10" align="left"><b>H1 (2026.01.01 - 2026.11.01)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Inputs:</td>
+      <td nowrap colspan="10" align="left"><b>Execution=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpMagic=20261127</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Signal=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpDonchianPeriod=20</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpAtrPeriod=14</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpSlAtrMult=2.5</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpRR=1.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Risk=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpRiskPercent=0.5</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpDailyLossPercent=2.0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpMaxTradesPerDay=3</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpMaxSpreadPoints=40</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>Session (GMT)=</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpServerGmtOffset=-2</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpUseSession=true</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpSessionStart=07:00</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpSessionEnd=16:00</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpFridayNoNew=16:00</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="10" align="left"><b>InpFridayClose=16:30</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3" >Company:</td>
+      <td nowrap colspan="10" align="left"><b>MetaQuotes Ltd.</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3" >Currency:</td>
+      <td nowrap colspan="10" align="left"><b>USD</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3" >Initial Deposit:</td>
+      <td nowrap colspan="10" align="left"><b>10 000.00</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3" >Leverage:</td>
+      <td nowrap colspan="10" align="left"><b>1:500</b></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+    </tr>
+   <tr>
+      <td colspan="13" align="center"><div style="font: 10pt Tahoma"><b>Results</b></div></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">History Quality:</td>
+      <td nowrap><b>100% real ticks</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Bars:</td>
+      <td nowrap><b>5181</b></td>
+      <td nowrap colspan="3">Ticks:</td>
+      <td nowrap><b>87130298</b></td>
+      <td nowrap colspan="3">Symbols:</td>
+      <td nowrap colspan="2"><b>1</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Total Net Profit:</td>
+      <td nowrap><b>-35.33</b></td>
+      <td nowrap colspan="3">Balance Drawdown Absolute:</td>
+      <td nowrap><b>270.02</b></td>
+      <td nowrap colspan="3">Equity Drawdown Absolute:</td>
+      <td nowrap colspan="2"><b>305.59</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Gross Profit:</td>
+      <td nowrap><b>3 354.14</b></td>
+      <td nowrap colspan="3">Balance Drawdown Maximal:</td>
+      <td nowrap><b>490.13 (4.80%)</b></td>
+      <td nowrap colspan="3">Equity Drawdown Maximal:</td>
+      <td nowrap colspan="2"><b>564.02 (5.50%)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Gross Loss:</td>
+      <td nowrap><b>-3 389.47</b></td>
+      <td nowrap colspan="3">Balance Drawdown Relative:</td>
+      <td nowrap><b>4.80% (490.13)</b></td>
+      <td nowrap colspan="3">Equity Drawdown Relative:</td>
+      <td nowrap colspan="2"><b>5.50% (564.02)</b></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+    </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Profit Factor:</td>
+      <td nowrap><b>0.99</b></td>
+      <td nowrap colspan="3">Expected Payoff:</td>
+      <td nowrap><b>-0.23</b></td>
+      <td nowrap colspan="3">Margin Level:</td>
+      <td nowrap colspan="2"><b>13755.79%</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Recovery Factor:</td>
+      <td nowrap><b>-0.06</b></td>
+      <td nowrap colspan="3">Sharpe Ratio:</td>
+      <td nowrap><b>-0.10</b></td>
+      <td nowrap colspan="3">Z-Score:</td>
+      <td nowrap colspan="2"><b>0.24 (18.97%)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">AHPR:</td>
+      <td nowrap><b>1.0000 (-0.00%)</b></td>
+      <td nowrap colspan="3">LR Correlation:</td>
+      <td nowrap><b>-0.58</b></td>
+      <td nowrap colspan="3">OnTester result:</td>
+      <td nowrap colspan="2"><b>0</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">GHPR:</td>
+      <td nowrap><b>1.0000 (-0.00%)</b></td>
+      <td nowrap colspan="3">LR Standard Error:</td>
+      <td nowrap><b>90.34</b></td>
+      <td nowrap colspan="3"></td>
+      <td nowrap colspan="2"><b></b></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+    </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Total Trades:</td>
+      <td nowrap><b>152</b></td>
+      <td nowrap colspan="3">Short Trades (won %):</td>
+      <td nowrap><b>58 (55.17%)</b></td>
+      <td nowrap colspan="3">Long Trades (won %):</td>
+      <td nowrap colspan="2"><b>94 (46.81%)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Total Deals:</td>
+      <td nowrap><b>304</b></td>
+      <td nowrap colspan="3">Profit Trades (% of total):</td>
+      <td nowrap><b>76 (50.00%)</b></td>
+      <td nowrap colspan="3">Loss Trades (% of total):</td>
+      <td nowrap colspan="2"><b>76 (50.00%)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Largest profit trade:</td>
+      <td nowrap><b>51.20</b></td>
+      <td nowrap colspan="3">Largest loss trade:</td>
+      <td nowrap colspan="2"><b>-54.21</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Average profit trade:</td>
+      <td nowrap><b>44.13</b></td>
+      <td nowrap colspan="3">Average loss trade:</td>
+      <td nowrap colspan="2"><b>-44.60</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Maximum consecutive wins ($):</td>
+      <td nowrap><b>5 (240.78)</b></td>
+      <td nowrap colspan="3">Maximum consecutive losses ($):</td>
+      <td nowrap colspan="2"><b>5 (-245.92)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Maximal consecutive profit (count):</td>
+      <td nowrap><b>240.78 (5)</b></td>
+      <td nowrap colspan="3">Maximal consecutive loss (count):</td>
+      <td nowrap colspan="2"><b>-245.92 (5)</b></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="4"></td>
+      <td nowrap colspan="3">Average consecutive wins:</td>
+      <td nowrap><b>2</b></td>
+      <td nowrap colspan="3">Average consecutive losses:</td>
+      <td nowrap colspan="2"><b>2</b></td>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13"><img src="repaired_OOS.png" title="Balance graph" width=820 height=200 border=0 alt="Graph"></th>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13"><img src="repaired_OOS-hst.png" width=860 height=400 border=0 alt="Graph"></th>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Correlation (Profits,MFE):</td>
+      <td nowrap><b>0.78</b></td>
+      <td nowrap colspan="3">Correlation (Profits,MAE):</td>
+      <td nowrap><b>0.83</b></td>
+      <td nowrap colspan="3">Correlation (MFE,MAE):</td>
+      <td nowrap colspan="2"><b>0.6347</b></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13"><img src="repaired_OOS-mfemae.png" width=860 height=400 border=0 alt="Graph"></th>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+   <tr align="right">
+      <td nowrap colspan="3">Minimal position holding time:</td>
+      <td nowrap><b>0:09:41</b></td>
+      <td nowrap colspan="3">Maximal position holding time:</td>
+      <td nowrap><b>73:33:30</b></td>
+      <td nowrap colspan="3">Average position holding time:</td>
+      <td nowrap colspan="2"><b>12:24:45</b></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13"><img src="repaired_OOS-holding.png" width=860 height=200 border=0 alt="Graph"></th>
+   </tr>
+   <tr align="right">
+      <td colspan="13" style="height: 10px"></td>
+   </tr>
+</table>
+<table cellspacing="1" cellpadding="3" border="0">
+   <tr>
+      <td style="width: 90px;height: 10px"></td>
+      <td style="width: 40px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 70px;"></td>
+      <td style="width: 70px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 60px;"></td>
+      <td style="width: 100px;"></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13" style="height: 25px"><div style="font: 10pt Tahoma"><b>Orders</b></div></th>
+   </tr>
+   <tr align="center" bgcolor="#E5F0FC">
+      <td nowrap style="height: 30px"><b>Open Time</b></td>
+      <td nowrap><b>Order</b></td>
+      <td nowrap><b>Symbol</b></td>
+      <td nowrap><b>Type</b></td>
+      <td nowrap colspan="2"><b>Volume</b></td>
+      <td nowrap><b>Price</b></td>
+      <td nowrap><b>S / L</b></td>
+      <td nowrap><b>T / P</b></td>
+      <td nowrap colspan="2"><b>Time</b></td>
+      <td nowrap><b>State</b></td>
+      <td nowrap><b>Comment</b></td>
+   </tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.05 11:00:00</td><td>2</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>211.144</td><td>209.932</td><td colspan="2">2026.01.05 11:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.05 16:47:31</td><td>3</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.05 16:47:31</td><td>filled</td><td>sl 211.144</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.08 09:00:00</td><td>4</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td>211.162</td><td>210.336</td><td colspan="2">2026.01.08 09:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.08 10:00:58</td><td>5</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.08 10:00:58</td><td>filled</td><td>tp 210.336</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.09 10:00:00</td><td>6</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>210.988</td><td>211.974</td><td colspan="2">2026.01.09 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.09 16:13:39</td><td>7</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.09 16:13:39</td><td>filled</td><td>tp 211.974</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.09 17:00:00</td><td>8</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>211.286</td><td>212.412</td><td colspan="2">2026.01.09 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.09 18:30:00</td><td>9</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.09 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.12 12:00:00</td><td>10</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>211.889</td><td>212.983</td><td colspan="2">2026.01.12 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.12 18:32:50</td><td>11</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.12 18:32:50</td><td>filled</td><td>tp 212.983</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.13 11:00:00</td><td>12</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td>213.530</td><td>214.878</td><td colspan="2">2026.01.13 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.13 17:57:58</td><td>13</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.13 17:57:58</td><td>filled</td><td>sl 213.530</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.15 16:00:00</td><td>14</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td>213.101</td><td>211.711</td><td colspan="2">2026.01.15 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.16 04:40:10</td><td>15</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.16 04:40:10</td><td>filled</td><td>tp 211.711</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.20 09:00:00</td><td>16</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>212.299</td><td>213.427</td><td colspan="2">2026.01.20 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.20 09:40:20</td><td>17</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.20 09:40:20</td><td>filled</td><td>tp 213.427</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.20 10:00:00</td><td>18</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td>212.730</td><td>214.082</td><td colspan="2">2026.01.20 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.20 10:59:06</td><td>19</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.20 10:59:06</td><td>filled</td><td>sl 212.730</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.21 12:00:00</td><td>20</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>212.448</td><td>211.304</td><td colspan="2">2026.01.21 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.21 16:37:29</td><td>21</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.21 16:37:29</td><td>filled</td><td>sl 212.448</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.21 17:00:00</td><td>22</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>211.915</td><td>213.437</td><td colspan="2">2026.01.21 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.22 17:19:24</td><td>23</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.22 17:19:24</td><td>filled</td><td>tp 213.437</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.23 09:00:00</td><td>24</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>213.654</td><td>214.790</td><td colspan="2">2026.01.23 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.23 09:33:09</td><td>25</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.23 09:33:09</td><td>filled</td><td>tp 214.790</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.29 10:00:00</td><td>26</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>211.322</td><td>212.794</td><td colspan="2">2026.01.29 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.29 17:16:18</td><td>27</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.29 17:16:18</td><td>filled</td><td>sl 211.322</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.30 16:00:00</td><td>28</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>211.391</td><td>212.945</td><td colspan="2">2026.01.30 16:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.30 18:30:00</td><td>29</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.01.30 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.02 09:00:00</td><td>30</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td>212.403</td><td>210.421</td><td colspan="2">2026.02.02 09:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.02 16:53:34</td><td>31</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.02 16:53:34</td><td>filled</td><td>sl 212.403</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.03 12:00:00</td><td>32</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>212.486</td><td>213.606</td><td colspan="2">2026.02.03 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.04 02:53:46</td><td>33</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.04 02:53:46</td><td>filled</td><td>tp 213.606</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.04 10:00:00</td><td>34</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>213.929</td><td>215.217</td><td colspan="2">2026.02.04 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.04 18:02:02</td><td>35</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.04 18:02:02</td><td>filled</td><td>sl 213.929</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.05 12:00:00</td><td>36</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>214.151</td><td>212.675</td><td colspan="2">2026.02.05 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.05 15:43:16</td><td>37</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.05 15:43:16</td><td>filled</td><td>tp 212.675</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.05 16:00:00</td><td>38</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td>213.766</td><td>211.700</td><td colspan="2">2026.02.05 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.06 02:06:10</td><td>39</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.06 02:06:10</td><td>filled</td><td>tp 211.700</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.06 12:00:00</td><td>40</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>212.421</td><td>214.091</td><td colspan="2">2026.02.06 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.06 18:30:00</td><td>41</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.06 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.09 17:00:00</td><td>42</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.06 / 0.06</td><td>0.000</td><td>213.487</td><td>211.133</td><td colspan="2">2026.02.09 17:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.09 22:57:51</td><td>43</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.06 / 0.06</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.09 22:57:51</td><td>filled</td><td>sl 213.487</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.10 13:00:00</td><td>44</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.08 / 0.08</td><td>0.000</td><td>212.915</td><td>211.097</td><td colspan="2">2026.02.10 13:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.10 16:40:37</td><td>45</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.08 / 0.08</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.10 16:40:37</td><td>filled</td><td>tp 211.097</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.10 17:00:00</td><td>46</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td>212.234</td><td>210.070</td><td colspan="2">2026.02.10 17:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.11 03:00:33</td><td>47</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.11 03:00:33</td><td>filled</td><td>tp 210.070</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.16 10:00:00</td><td>48</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>208.588</td><td>209.858</td><td colspan="2">2026.02.16 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.17 03:55:47</td><td>49</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.17 03:55:47</td><td>filled</td><td>sl 208.588</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.17 10:00:00</td><td>50</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>208.403</td><td>206.861</td><td colspan="2">2026.02.17 10:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.18 09:45:25</td><td>51</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.18 09:45:25</td><td>filled</td><td>sl 208.403</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.18 10:00:00</td><td>52</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>207.789</td><td>209.047</td><td colspan="2">2026.02.18 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.18 16:42:11</td><td>53</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.18 16:42:11</td><td>filled</td><td>tp 209.047</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.18 17:00:00</td><td>54</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td>208.319</td><td>209.635</td><td colspan="2">2026.02.18 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.19 13:35:18</td><td>55</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.19 13:35:18</td><td>filled</td><td>sl 208.319</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.19 14:00:00</td><td>56</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.08 / 0.08</td><td>0.000</td><td>209.084</td><td>207.332</td><td colspan="2">2026.02.19 14:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.20 09:58:01</td><td>57</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.08 / 0.08</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.20 09:58:01</td><td>filled</td><td>sl 209.084</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.20 10:00:00</td><td>58</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td>208.399</td><td>209.765</td><td colspan="2">2026.02.20 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.20 18:30:00</td><td>59</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.20 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.24 10:00:00</td><td>60</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>209.575</td><td>211.213</td><td colspan="2">2026.02.24 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.25 10:43:43</td><td>61</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.25 10:43:43</td><td>filled</td><td>tp 211.213</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.25 11:00:00</td><td>62</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>210.475</td><td>212.071</td><td colspan="2">2026.02.25 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.25 21:32:56</td><td>63</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.25 21:32:56</td><td>filled</td><td>tp 212.071</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.26 11:00:00</td><td>64</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>211.606</td><td>210.352</td><td colspan="2">2026.02.26 11:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.26 19:49:30</td><td>65</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.02.26 19:49:30</td><td>filled</td><td>tp 210.352</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.02 15:00:00</td><td>66</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td>209.792</td><td>211.884</td><td colspan="2">2026.03.02 15:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.03 09:56:55</td><td>67</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.03 09:56:55</td><td>filled</td><td>sl 209.792</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.03 10:00:00</td><td>68</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>210.666</td><td>209.192</td><td colspan="2">2026.03.03 10:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.03 22:59:34</td><td>69</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.03 22:59:34</td><td>filled</td><td>sl 210.666</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.05 15:00:00</td><td>70</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>209.643</td><td>211.291</td><td colspan="2">2026.03.05 15:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.06 18:30:00</td><td>71</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.06 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.09 15:00:00</td><td>72</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>210.926</td><td>212.546</td><td colspan="2">2026.03.09 15:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.11 03:01:59</td><td>73</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.11 03:01:59</td><td>filled</td><td>tp 212.546</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.11 17:00:00</td><td>74</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td>212.305</td><td>213.727</td><td colspan="2">2026.03.11 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.13 08:36:12</td><td>75</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.13 08:36:12</td><td>filled</td><td>sl 212.305</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.13 09:00:00</td><td>76</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>212.880</td><td>211.714</td><td colspan="2">2026.03.13 09:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.13 09:51:02</td><td>77</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.13 09:51:02</td><td>filled</td><td>tp 211.714</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.13 10:00:00</td><td>78</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>212.379</td><td>211.081</td><td colspan="2">2026.03.13 10:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.13 18:30:00</td><td>79</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.13 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.16 09:00:00</td><td>80</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>211.604</td><td>210.524</td><td colspan="2">2026.03.16 09:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.16 16:47:56</td><td>81</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.16 16:47:56</td><td>filled</td><td>sl 211.604</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.16 17:00:00</td><td>82</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>211.046</td><td>212.194</td><td colspan="2">2026.03.16 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.17 11:31:28</td><td>83</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.17 11:31:28</td><td>filled</td><td>tp 212.194</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.17 12:00:00</td><td>84</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>211.671</td><td>212.765</td><td colspan="2">2026.03.17 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.19 09:02:12</td><td>85</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.19 09:02:12</td><td>filled</td><td>sl 211.671</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.19 10:00:00</td><td>86</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td>211.928</td><td>210.466</td><td colspan="2">2026.03.19 10:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.19 21:06:19</td><td>87</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.19 21:06:19</td><td>filled</td><td>sl 211.928</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.20 10:00:00</td><td>88</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>211.968</td><td>213.126</td><td colspan="2">2026.03.20 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.20 16:20:41</td><td>89</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.20 16:20:41</td><td>filled</td><td>sl 211.968</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.23 12:00:00</td><td>90</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>212.563</td><td>210.839</td><td colspan="2">2026.03.23 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.23 13:05:56</td><td>91</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.23 13:05:56</td><td>filled</td><td>sl 212.563</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.27 14:00:00</td><td>92</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td>212.835</td><td>211.837</td><td colspan="2">2026.03.27 14:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.27 16:11:46</td><td>93</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.27 16:11:46</td><td>filled</td><td>sl 212.835</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.30 11:00:00</td><td>94</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>212.224</td><td>211.032</td><td colspan="2">2026.03.30 11:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.30 15:00:48</td><td>95</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.30 15:00:48</td><td>filled</td><td>tp 211.032</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.30 16:00:00</td><td>96</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>211.440</td><td>210.184</td><td colspan="2">2026.03.30 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.31 17:56:16</td><td>97</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.03.31 17:56:16</td><td>filled</td><td>tp 210.184</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.03 09:00:00</td><td>98</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td>210.847</td><td>211.692</td><td colspan="2">2026.04.03 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.03 15:30:01</td><td>99</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.03 15:30:01</td><td>filled</td><td>sl 210.847</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.06 11:00:00</td><td>100</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>210.648</td><td>211.846</td><td colspan="2">2026.04.06 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.07 11:55:19</td><td>101</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.07 11:55:19</td><td>filled</td><td>tp 211.846</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.07 12:00:00</td><td>102</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.17 / 0.17</td><td>0.000</td><td>211.414</td><td>212.308</td><td colspan="2">2026.04.07 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.08 01:00:25</td><td>103</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.17 / 0.17</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.08 01:00:25</td><td>filled</td><td>tp 212.308</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.08 14:00:00</td><td>104</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>212.167</td><td>213.749</td><td colspan="2">2026.04.08 14:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.09 18:32:44</td><td>105</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.09 18:32:44</td><td>filled</td><td>tp 213.749</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.10 13:00:00</td><td>106</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td>213.620</td><td>214.382</td><td colspan="2">2026.04.10 13:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.10 16:29:21</td><td>107</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.10 16:29:21</td><td>filled</td><td>tp 214.382</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.10 17:00:00</td><td>108</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>213.903</td><td>214.683</td><td colspan="2">2026.04.10 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.10 18:30:00</td><td>109</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.10 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.14 15:00:00</td><td>110</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>214.982</td><td>216.014</td><td colspan="2">2026.04.14 15:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.17 16:33:30</td><td>111</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.17 16:33:30</td><td>filled</td><td>sl 214.982</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.17 17:00:00</td><td>112</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>215.295</td><td>214.153</td><td colspan="2">2026.04.17 17:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.17 17:39:50</td><td>113</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.17 17:39:50</td><td>filled</td><td>tp 214.153</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.22 12:00:00</td><td>114</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td>215.152</td><td>216.056</td><td colspan="2">2026.04.22 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.22 14:25:46</td><td>115</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.22 14:25:46</td><td>filled</td><td>sl 215.152</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.23 12:00:00</td><td>116</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td>215.224</td><td>216.116</td><td colspan="2">2026.04.23 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.23 15:46:32</td><td>117</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.23 15:46:32</td><td>filled</td><td>sl 215.224</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.27 14:00:00</td><td>118</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>215.440</td><td>216.208</td><td colspan="2">2026.04.27 14:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.28 06:04:03</td><td>119</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.28 06:04:03</td><td>filled</td><td>sl 215.440</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.29 14:00:00</td><td>120</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.22 / 0.22</td><td>0.000</td><td>215.502</td><td>216.232</td><td colspan="2">2026.04.29 14:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.29 18:45:18</td><td>121</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.22 / 0.22</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.29 18:45:18</td><td>filled</td><td>tp 216.232</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.30 10:00:00</td><td>122</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td>215.923</td><td>216.893</td><td colspan="2">2026.04.30 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.30 10:57:03</td><td>123</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.30 10:57:03</td><td>filled</td><td>sl 215.923</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.30 12:00:00</td><td>124</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>215.968</td><td>214.416</td><td colspan="2">2026.04.30 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.30 13:29:36</td><td>125</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.30 13:29:36</td><td>filled</td><td>tp 214.416</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.30 14:00:00</td><td>126</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.06 / 0.06</td><td>0.000</td><td>213.914</td><td>211.336</td><td colspan="2">2026.04.30 14:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.30 14:36:53</td><td>127</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.06 / 0.06</td><td>0.000</td><td></td><td></td><td colspan="2">2026.04.30 14:36:53</td><td>filled</td><td>tp 211.336</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.05 13:00:00</td><td>128</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>212.777</td><td>213.845</td><td colspan="2">2026.05.05 13:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.05 16:51:05</td><td>129</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.05 16:51:05</td><td>filled</td><td>tp 213.845</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.05 17:00:00</td><td>130</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>213.275</td><td>214.423</td><td colspan="2">2026.05.05 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.06 07:27:50</td><td>131</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.06 07:27:50</td><td>filled</td><td>sl 213.275</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.07 11:00:00</td><td>132</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>212.329</td><td>213.367</td><td colspan="2">2026.05.07 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.08 12:08:34</td><td>133</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.08 12:08:34</td><td>filled</td><td>tp 213.367</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.11 12:00:00</td><td>134</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>213.018</td><td>214.528</td><td colspan="2">2026.05.11 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.12 08:55:59</td><td>135</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.12 08:55:59</td><td>filled</td><td>sl 213.018</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.13 09:00:00</td><td>136</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>213.257</td><td>214.039</td><td colspan="2">2026.05.13 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.13 12:46:36</td><td>137</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.13 12:46:36</td><td>filled</td><td>sl 213.257</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.13 16:00:00</td><td>138</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>213.453</td><td>212.413</td><td colspan="2">2026.05.13 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.13 18:35:58</td><td>139</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.13 18:35:58</td><td>filled</td><td>sl 213.453</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.15 09:00:00</td><td>140</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>212.231</td><td>211.013</td><td colspan="2">2026.05.15 09:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.15 18:30:00</td><td>141</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.15 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.18 10:00:00</td><td>142</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>211.680</td><td>212.766</td><td colspan="2">2026.05.18 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.18 17:18:30</td><td>143</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.18 17:18:30</td><td>filled</td><td>tp 212.766</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.21 10:00:00</td><td>144</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.26 / 0.26</td><td>0.000</td><td>213.392</td><td>214.004</td><td colspan="2">2026.05.21 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.21 10:25:52</td><td>145</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.26 / 0.26</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.21 10:25:52</td><td>filled</td><td>sl 213.392</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.22 17:00:00</td><td>146</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td>213.399</td><td>214.153</td><td colspan="2">2026.05.22 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.22 18:30:00</td><td>147</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.22 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.25 11:00:00</td><td>148</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td>213.975</td><td>214.783</td><td colspan="2">2026.05.25 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.28 00:00:30</td><td>149</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.28 00:00:30</td><td>filled</td><td>sl 213.975</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.29 12:00:00</td><td>150</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.24 / 0.24</td><td>0.000</td><td>213.956</td><td>213.316</td><td colspan="2">2026.05.29 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.29 15:59:07</td><td>151</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.24 / 0.24</td><td>0.000</td><td></td><td></td><td colspan="2">2026.05.29 15:59:07</td><td>filled</td><td>sl 213.956</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.01 09:00:00</td><td>152</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td>214.333</td><td>215.057</td><td colspan="2">2026.06.01 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.01 16:49:29</td><td>153</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.01 16:49:29</td><td>filled</td><td>sl 214.333</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.02 10:00:00</td><td>154</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.23 / 0.23</td><td>0.000</td><td>214.923</td><td>215.609</td><td colspan="2">2026.06.02 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.03 09:24:09</td><td>155</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.23 / 0.23</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.03 09:24:09</td><td>filled</td><td>sl 214.923</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.03 11:00:00</td><td>156</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td>215.296</td><td>214.488</td><td colspan="2">2026.06.03 11:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.03 11:31:16</td><td>157</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.03 11:31:16</td><td>filled</td><td>tp 214.488</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.04 15:00:00</td><td>158</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td>214.622</td><td>215.450</td><td colspan="2">2026.06.04 15:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.05 00:00:58</td><td>159</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.05 00:00:58</td><td>filled</td><td>sl 214.622</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.05 12:00:00</td><td>160</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.24 / 0.24</td><td>0.000</td><td>214.904</td><td>215.546</td><td colspan="2">2026.06.05 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.05 13:29:22</td><td>161</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.24 / 0.24</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.05 13:29:22</td><td>filled</td><td>tp 215.546</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.05 14:00:00</td><td>162</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>215.093</td><td>215.863</td><td colspan="2">2026.06.05 14:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.05 15:30:10</td><td>163</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.05 15:30:10</td><td>filled</td><td>sl 215.093</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.05 17:00:00</td><td>164</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>215.106</td><td>214.034</td><td colspan="2">2026.06.05 17:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.05 18:30:00</td><td>165</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.05 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.08 12:00:00</td><td>166</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>213.967</td><td>212.377</td><td colspan="2">2026.06.08 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.09 07:27:58</td><td>167</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.09 07:27:58</td><td>filled</td><td>sl 213.967</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.09 11:00:00</td><td>168</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td>213.778</td><td>214.526</td><td colspan="2">2026.06.09 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.09 13:16:54</td><td>169</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.09 13:16:54</td><td>filled</td><td>tp 214.526</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.09 14:00:00</td><td>170</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td>214.147</td><td>214.979</td><td colspan="2">2026.06.09 14:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.10 12:50:19</td><td>171</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.10 12:50:19</td><td>filled</td><td>tp 214.979</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.10 13:00:00</td><td>172</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td>214.479</td><td>215.437</td><td colspan="2">2026.06.10 13:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.11 00:00:31</td><td>173</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.11 00:00:31</td><td>filled</td><td>sl 214.479</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.16 14:00:00</td><td>174</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td>214.797</td><td>215.771</td><td colspan="2">2026.06.16 14:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.17 11:41:43</td><td>175</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.17 11:41:43</td><td>filled</td><td>sl 214.797</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.17 17:00:00</td><td>176</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>215.143</td><td>214.373</td><td colspan="2">2026.06.17 17:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.17 21:00:26</td><td>177</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.17 21:00:26</td><td>filled</td><td>tp 214.373</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.18 12:00:00</td><td>178</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>213.725</td><td>212.171</td><td colspan="2">2026.06.18 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.19 18:30:00</td><td>179</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.19 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.22 13:00:00</td><td>180</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>213.157</td><td>214.777</td><td colspan="2">2026.06.22 13:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.23 18:30:57</td><td>181</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.23 18:30:57</td><td>filled</td><td>sl 213.157</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.24 14:00:00</td><td>182</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>213.329</td><td>212.095</td><td colspan="2">2026.06.24 14:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.25 10:04:20</td><td>183</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.25 10:04:20</td><td>filled</td><td>sl 213.329</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.25 11:00:00</td><td>184</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>212.958</td><td>213.746</td><td colspan="2">2026.06.25 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.25 14:51:51</td><td>185</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.25 14:51:51</td><td>filled</td><td>sl 212.958</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.26 17:00:00</td><td>186</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>213.233</td><td>214.301</td><td colspan="2">2026.06.26 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.26 18:30:00</td><td>187</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.26 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.29 10:00:00</td><td>188</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td>213.574</td><td>214.402</td><td colspan="2">2026.06.29 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.29 16:26:30</td><td>189</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.29 16:26:30</td><td>filled</td><td>tp 214.402</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.29 17:00:00</td><td>190</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td>213.914</td><td>214.848</td><td colspan="2">2026.06.29 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.30 03:52:06</td><td>191</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td></td><td></td><td colspan="2">2026.06.30 03:52:06</td><td>filled</td><td>tp 214.848</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.06 09:00:00</td><td>192</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>215.777</td><td>216.549</td><td colspan="2">2026.07.06 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.06 13:17:24</td><td>193</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.06 13:17:24</td><td>filled</td><td>tp 216.549</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.06 16:00:00</td><td>194</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.17 / 0.17</td><td>0.000</td><td>216.218</td><td>217.144</td><td colspan="2">2026.07.06 16:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.06 21:46:58</td><td>195</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.17 / 0.17</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.06 21:46:58</td><td>filled</td><td>tp 217.144</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.08 17:00:00</td><td>196</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>216.782</td><td>217.892</td><td colspan="2">2026.07.08 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.09 09:24:28</td><td>197</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.09 09:24:28</td><td>filled</td><td>tp 217.892</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.09 10:00:00</td><td>198</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td>217.524</td><td>218.266</td><td colspan="2">2026.07.09 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.09 14:29:05</td><td>199</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.09 14:29:05</td><td>filled</td><td>sl 217.524</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.10 12:00:00</td><td>200</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>217.413</td><td>216.221</td><td colspan="2">2026.07.10 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.10 18:30:00</td><td>201</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.10 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.15 09:00:00</td><td>202</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td>217.118</td><td>217.934</td><td colspan="2">2026.07.15 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.15 16:45:49</td><td>203</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.15 16:45:49</td><td>filled</td><td>tp 217.934</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.15 17:00:00</td><td>204</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td>217.549</td><td>218.519</td><td colspan="2">2026.07.15 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.15 17:50:20</td><td>205</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.15 17:50:20</td><td>filled</td><td>tp 218.519</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.17 11:00:00</td><td>206</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>218.792</td><td>217.992</td><td colspan="2">2026.07.17 11:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.17 18:30:00</td><td>207</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.17 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.20 09:00:00</td><td>208</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>218.266</td><td>219.066</td><td colspan="2">2026.07.20 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.20 18:00:28</td><td>209</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.20 18:00:28</td><td>filled</td><td>sl 218.266</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.21 16:00:00</td><td>210</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.17 / 0.17</td><td>0.000</td><td>218.320</td><td>217.408</td><td colspan="2">2026.07.21 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.21 21:06:13</td><td>211</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.17 / 0.17</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.21 21:06:13</td><td>filled</td><td>sl 218.320</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.23 17:00:00</td><td>212</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td>218.059</td><td>219.027</td><td colspan="2">2026.07.23 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.23 18:22:00</td><td>213</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.23 18:22:00</td><td>filled</td><td>sl 218.059</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.27 14:00:00</td><td>214</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td>218.328</td><td>217.432</td><td colspan="2">2026.07.27 14:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.29 07:24:51</td><td>215</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.29 07:24:51</td><td>filled</td><td>tp 217.432</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.30 12:00:00</td><td>216</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.17 / 0.17</td><td>0.000</td><td>218.100</td><td>219.054</td><td colspan="2">2026.07.30 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.30 13:15:49</td><td>217</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.17 / 0.17</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.30 13:15:49</td><td>filled</td><td>sl 218.100</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.30 17:00:00</td><td>218</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.06 / 0.06</td><td>0.000</td><td>215.760</td><td>213.260</td><td colspan="2">2026.07.30 17:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.30 17:15:45</td><td>219</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.06 / 0.06</td><td>0.000</td><td></td><td></td><td colspan="2">2026.07.30 17:15:45</td><td>filled</td><td>tp 213.260</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.04 11:00:00</td><td>220</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>211.281</td><td>212.817</td><td colspan="2">2026.08.04 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.06 17:06:00</td><td>221</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.06 17:06:00</td><td>filled</td><td>tp 212.817</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.07 14:00:00</td><td>222</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>213.101</td><td>212.343</td><td colspan="2">2026.08.07 14:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.07 15:34:17</td><td>223</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.07 15:34:17</td><td>filled</td><td>tp 212.343</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.07 16:00:00</td><td>224</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>213.070</td><td>211.784</td><td colspan="2">2026.08.07 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.07 18:30:00</td><td>225</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.07 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.10 09:00:00</td><td>226</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>213.116</td><td>214.222</td><td colspan="2">2026.08.10 09:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.10 11:54:00</td><td>227</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.10 11:54:00</td><td>filled</td><td>tp 214.222</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.10 12:00:00</td><td>228</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>213.662</td><td>214.844</td><td colspan="2">2026.08.10 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.10 17:07:49</td><td>229</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.10 17:07:49</td><td>filled</td><td>tp 214.844</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.14 12:00:00</td><td>230</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.27 / 0.27</td><td>0.000</td><td>214.968</td><td>215.554</td><td colspan="2">2026.08.14 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.14 15:30:05</td><td>231</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.27 / 0.27</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.14 15:30:05</td><td>filled</td><td>sl 214.968</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.17 16:00:00</td><td>232</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td>215.579</td><td>216.327</td><td colspan="2">2026.08.17 16:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.19 15:22:34</td><td>233</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.19 15:22:34</td><td>filled</td><td>sl 215.579</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.19 16:00:00</td><td>234</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>216.104</td><td>215.102</td><td colspan="2">2026.08.19 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.20 01:02:00</td><td>235</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.20 01:02:00</td><td>filled</td><td>tp 215.102</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.20 12:00:00</td><td>236</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>215.560</td><td>216.682</td><td colspan="2">2026.08.20 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.20 18:51:51</td><td>237</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.20 18:51:51</td><td>filled</td><td>tp 216.682</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.25 11:00:00</td><td>238</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>217.068</td><td>217.866</td><td colspan="2">2026.08.25 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.25 15:01:07</td><td>239</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.25 15:01:07</td><td>filled</td><td>sl 217.068</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.26 13:00:00</td><td>240</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td>217.029</td><td>216.277</td><td colspan="2">2026.08.26 13:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.27 03:54:42</td><td>241</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.27 03:54:42</td><td>filled</td><td>tp 216.277</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.28 13:00:00</td><td>242</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.26 / 0.26</td><td>0.000</td><td>216.558</td><td>217.170</td><td colspan="2">2026.08.28 13:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.28 17:02:31</td><td>243</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.26 / 0.26</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.28 17:02:31</td><td>filled</td><td>sl 216.558</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.31 11:00:00</td><td>244</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td>216.568</td><td>215.764</td><td colspan="2">2026.08.31 11:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.31 17:53:06</td><td>245</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.19 / 0.19</td><td>0.000</td><td></td><td></td><td colspan="2">2026.08.31 17:53:06</td><td>filled</td><td>sl 216.568</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.01 13:00:00</td><td>246</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.22 / 0.22</td><td>0.000</td><td>216.359</td><td>217.055</td><td colspan="2">2026.09.01 13:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 00:00:04</td><td>247</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.22 / 0.22</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.02 00:00:04</td><td>filled</td><td>sl 216.359</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 09:00:00</td><td>248</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td>216.166</td><td>215.438</td><td colspan="2">2026.09.02 09:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 09:09:41</td><td>249</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.21 / 0.21</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.02 09:09:41</td><td>filled</td><td>tp 215.438</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 10:00:00</td><td>250</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td>215.766</td><td>214.906</td><td colspan="2">2026.09.02 10:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 10:57:56</td><td>251</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.18 / 0.18</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.02 10:57:56</td><td>filled</td><td>sl 215.766</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 16:00:00</td><td>252</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>215.666</td><td>214.432</td><td colspan="2">2026.09.02 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 16:26:29</td><td>253</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.02 16:26:29</td><td>filled</td><td>tp 214.432</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.03 09:00:00</td><td>254</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>213.162</td><td>211.464</td><td colspan="2">2026.09.03 09:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.03 10:06:25</td><td>255</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.03 10:06:25</td><td>filled</td><td>tp 211.464</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.03 15:00:00</td><td>256</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.05 / 0.05</td><td>0.000</td><td>212.043</td><td>209.223</td><td colspan="2">2026.09.03 15:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.04 18:30:00</td><td>257</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.05 / 0.05</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.04 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.07 12:00:00</td><td>258</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td>210.073</td><td>208.083</td><td colspan="2">2026.09.07 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.08 03:16:48</td><td>259</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.08 03:16:48</td><td>filled</td><td>tp 208.083</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.10 14:00:00</td><td>260</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>207.894</td><td>209.332</td><td colspan="2">2026.09.10 14:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.11 14:02:04</td><td>261</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.11 14:02:04</td><td>filled</td><td>sl 207.894</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.11 16:00:00</td><td>262</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.08 / 0.08</td><td>0.000</td><td>208.402</td><td>206.694</td><td colspan="2">2026.09.11 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.11 18:30:00</td><td>263</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.08 / 0.08</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.11 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.14 12:00:00</td><td>264</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>207.654</td><td>209.149</td><td colspan="2">2026.09.14 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.15 16:34:10</td><td>265</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.15 16:34:10</td><td>filled</td><td>tp 209.149</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.15 17:00:00</td><td>266</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>208.515</td><td>209.737</td><td colspan="2">2026.09.15 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.16 18:45:09</td><td>267</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.16 18:45:09</td><td>filled</td><td>sl 208.515</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.18 11:00:00</td><td>268</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td>209.463</td><td>211.621</td><td colspan="2">2026.09.18 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.18 18:30:00</td><td>269</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.07 / 0.07</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.18 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.21 15:00:00</td><td>270</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>209.986</td><td>211.198</td><td colspan="2">2026.09.21 15:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.22 11:41:29</td><td>271</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.22 11:41:29</td><td>filled</td><td>sl 209.986</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.22 12:00:00</td><td>272</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>210.527</td><td>209.343</td><td colspan="2">2026.09.22 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.24 03:25:30</td><td>273</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.24 03:25:30</td><td>filled</td><td>tp 209.343</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.24 13:00:00</td><td>274</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td>209.242</td><td>210.814</td><td colspan="2">2026.09.24 13:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 06:46:27</td><td>275</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.1 / 0.1</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.25 06:46:27</td><td>filled</td><td>sl 209.242</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 17:00:00</td><td>276</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.08 / 0.08</td><td>0.000</td><td>209.025</td><td>207.219</td><td colspan="2">2026.09.25 17:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 18:30:00</td><td>277</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.08 / 0.08</td><td>0.000</td><td></td><td></td><td colspan="2">2026.09.25 18:30:00</td><td>filled</td><td></td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.30 12:00:00</td><td>278</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>207.584</td><td>209.184</td><td colspan="2">2026.09.30 12:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.01 03:11:04</td><td>279</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.01 03:11:04</td><td>filled</td><td>tp 209.184</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.05 15:00:00</td><td>280</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>208.467</td><td>210.087</td><td colspan="2">2026.10.05 15:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.07 03:00:49</td><td>281</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.07 03:00:49</td><td>filled</td><td>tp 210.087</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.07 11:00:00</td><td>282</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>209.829</td><td>208.767</td><td colspan="2">2026.10.07 11:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.07 15:47:28</td><td>283</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.07 15:47:28</td><td>filled</td><td>tp 208.767</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.07 16:00:00</td><td>284</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td>209.595</td><td>208.151</td><td colspan="2">2026.10.07 16:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.09 10:19:38</td><td>285</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.11 / 0.11</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.09 10:19:38</td><td>filled</td><td>sl 209.595</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.09 11:00:00</td><td>286</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>209.205</td><td>210.253</td><td colspan="2">2026.10.09 11:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.09 15:09:31</td><td>287</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.09 15:09:31</td><td>filled</td><td>sl 209.205</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.12 10:00:00</td><td>288</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td>209.523</td><td>210.279</td><td colspan="2">2026.10.12 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.12 19:32:24</td><td>289</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.2 / 0.2</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.12 19:32:24</td><td>filled</td><td>sl 209.523</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.13 12:00:00</td><td>290</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>209.457</td><td>208.427</td><td colspan="2">2026.10.13 12:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.13 13:31:14</td><td>291</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.13 13:31:14</td><td>filled</td><td>sl 209.457</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.13 17:00:00</td><td>292</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>209.099</td><td>210.384</td><td colspan="2">2026.10.13 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.14 17:41:47</td><td>293</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.14 17:41:47</td><td>filled</td><td>sl 209.099</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.16 10:00:00</td><td>294</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td>209.744</td><td>210.688</td><td colspan="2">2026.10.16 10:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.16 13:26:14</td><td>295</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.16 / 0.16</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.16 13:26:14</td><td>filled</td><td>tp 210.688</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.19 15:00:00</td><td>296</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td>210.493</td><td>211.531</td><td colspan="2">2026.10.19 15:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.20 16:46:48</td><td>297</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.15 / 0.15</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.20 16:46:48</td><td>filled</td><td>tp 211.531</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.20 17:00:00</td><td>298</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td>211.000</td><td>212.194</td><td colspan="2">2026.10.20 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.22 08:43:59</td><td>299</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.13 / 0.13</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.22 08:43:59</td><td>filled</td><td>sl 211.000</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.22 09:00:00</td><td>300</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td>211.439</td><td>210.379</td><td colspan="2">2026.10.22 09:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.22 10:10:58</td><td>301</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.14 / 0.14</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.22 10:10:58</td><td>filled</td><td>tp 210.379</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.22 13:00:00</td><td>302</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td>210.852</td><td>209.200</td><td colspan="2">2026.10.22 13:00:00</td><td>filled</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.23 16:15:28</td><td>303</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.09 / 0.09</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.23 16:15:28</td><td>filled</td><td>tp 209.200</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.29 17:00:00</td><td>304</td><td>GBPJPY</td><td>buy</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td>210.202</td><td>211.476</td><td colspan="2">2026.10.29 17:00:00</td><td>filled</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.30 18:30:00</td><td>305</td><td>GBPJPY</td><td>sell</td><td colspan="2">0.12 / 0.12</td><td>0.000</td><td></td><td></td><td colspan="2">2026.10.30 18:30:00</td><td>filled</td><td></td></tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+   </tr>
+   <tr align="center">
+      <th colspan="13" style="height: 25px"><div style="font: 10pt Tahoma"><b>Deals</b></div></th>
+   </tr>
+   <tr align="center" bgcolor="#E5F0FC">
+      <td nowrap style="height: 30px"><b>Time</b></td>
+      <td nowrap><b>Deal</b></td>
+      <td nowrap><b>Symbol</b></td>
+      <td nowrap><b>Type</b></td>
+      <td nowrap><b>Direction</b></td>
+      <td nowrap><b>Volume</b></td>
+      <td nowrap><b>Price</b></td>
+      <td nowrap><b>Order</b></td>
+      <td nowrap><b>Commission</b></td>
+      <td nowrap><b>Swap</b></td>
+      <td nowrap><b>Profit</b></td>
+      <td nowrap><b>Balance</b></td>
+      <td nowrap><b>Comment</b></td>
+   </tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.01 00:00:00</td><td>1</td><td></td><td>balance</td><td></td><td></td><td></td><td></td><td>0.00</td><td>0.00</td><td>10 000.00</td><td>10 000.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.05 11:00:00</td><td>2</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.12</td><td>210.538</td><td>2</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 000.00</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.05 16:47:31</td><td>3</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.12</td><td>211.146</td><td>3</td><td>0.00</td><td>0.00</td><td>-46.55</td><td>9 953.45</td><td>sl 211.144</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.08 09:00:00</td><td>4</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.18</td><td>210.749</td><td>4</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 953.45</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.08 10:00:58</td><td>5</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.18</td><td>210.336</td><td>5</td><td>0.00</td><td>0.00</td><td>47.51</td><td>10 000.96</td><td>tp 210.336</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.09 10:00:00</td><td>6</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.15</td><td>211.481</td><td>6</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 000.96</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.09 16:13:39</td><td>7</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.15</td><td>211.976</td><td>7</td><td>0.00</td><td>0.00</td><td>47.01</td><td>10 047.97</td><td>tp 211.974</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.09 17:00:00</td><td>8</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>211.849</td><td>8</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 047.97</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.09 18:30:00</td><td>9</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>211.900</td><td>9</td><td>0.00</td><td>0.00</td><td>4.52</td><td>10 052.49</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.12 12:00:00</td><td>10</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>212.436</td><td>10</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 052.49</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.12 18:32:50</td><td>11</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>212.984</td><td>11</td><td>0.00</td><td>0.00</td><td>48.52</td><td>10 101.01</td><td>tp 212.983</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.13 11:00:00</td><td>12</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.11</td><td>214.204</td><td>12</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 101.01</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.13 17:57:58</td><td>13</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.11</td><td>213.530</td><td>13</td><td>0.00</td><td>0.00</td><td>-46.65</td><td>10 054.36</td><td>sl 213.530</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.15 16:00:00</td><td>14</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.11</td><td>212.406</td><td>14</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 054.36</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.16 04:40:10</td><td>15</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.11</td><td>211.711</td><td>15</td><td>0.00</td><td>-0.15</td><td>48.35</td><td>10 102.56</td><td>tp 211.711</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.20 09:00:00</td><td>16</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>212.863</td><td>16</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 102.56</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.20 09:40:20</td><td>17</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>213.442</td><td>17</td><td>0.00</td><td>0.00</td><td>51.20</td><td>10 153.76</td><td>tp 213.427</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.20 10:00:00</td><td>18</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.11</td><td>213.406</td><td>18</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 153.76</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.20 10:59:06</td><td>19</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.11</td><td>212.724</td><td>19</td><td>0.00</td><td>0.00</td><td>-47.55</td><td>10 106.21</td><td>sl 212.730</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.21 12:00:00</td><td>20</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.13</td><td>211.876</td><td>20</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 106.21</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.21 16:37:29</td><td>21</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.13</td><td>212.450</td><td>21</td><td>0.00</td><td>0.00</td><td>-47.22</td><td>10 058.99</td><td>sl 212.448</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.21 17:00:00</td><td>22</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>212.676</td><td>22</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 058.99</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.22 17:19:24</td><td>23</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>213.448</td><td>23</td><td>0.00</td><td>0.06</td><td>48.73</td><td>10 107.78</td><td>tp 213.437</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.23 09:00:00</td><td>24</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>214.222</td><td>24</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 107.78</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.23 09:33:09</td><td>25</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>214.797</td><td>25</td><td>0.00</td><td>0.00</td><td>50.56</td><td>10 158.34</td><td>tp 214.790</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.29 10:00:00</td><td>26</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>212.058</td><td>26</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 158.34</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.29 17:16:18</td><td>27</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>211.309</td><td>27</td><td>0.00</td><td>0.00</td><td>-48.85</td><td>10 109.49</td><td>sl 211.322</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.01.30 16:00:00</td><td>28</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>212.168</td><td>28</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 109.49</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.01.30 18:30:00</td><td>29</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>211.730</td><td>29</td><td>0.00</td><td>0.00</td><td>-28.38</td><td>10 081.11</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.02 09:00:00</td><td>30</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.07</td><td>211.412</td><td>30</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 081.11</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.02 16:53:34</td><td>31</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.07</td><td>212.407</td><td>31</td><td>0.00</td><td>0.00</td><td>-44.85</td><td>10 036.26</td><td>sl 212.403</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.03 12:00:00</td><td>32</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.13</td><td>213.046</td><td>32</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 036.26</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.04 02:53:46</td><td>33</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.13</td><td>213.611</td><td>33</td><td>0.00</td><td>0.03</td><td>47.08</td><td>10 083.37</td><td>tp 213.606</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.04 10:00:00</td><td>34</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.12</td><td>214.573</td><td>34</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 083.37</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.04 18:02:02</td><td>35</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.12</td><td>213.929</td><td>35</td><td>0.00</td><td>0.00</td><td>-49.34</td><td>10 034.03</td><td>sl 213.929</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.05 12:00:00</td><td>36</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.1</td><td>213.413</td><td>36</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 034.03</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.05 15:43:16</td><td>37</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.1</td><td>212.671</td><td>37</td><td>0.00</td><td>0.00</td><td>47.38</td><td>10 081.41</td><td>tp 212.675</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.05 16:00:00</td><td>38</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.07</td><td>212.733</td><td>38</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 081.41</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.06 02:06:10</td><td>39</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.07</td><td>211.700</td><td>39</td><td>0.00</td><td>-0.10</td><td>46.17</td><td>10 127.48</td><td>tp 211.700</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.06 12:00:00</td><td>40</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.09</td><td>213.256</td><td>40</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 127.48</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.06 18:30:00</td><td>41</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.09</td><td>213.672</td><td>41</td><td>0.00</td><td>0.00</td><td>23.85</td><td>10 151.33</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.09 17:00:00</td><td>42</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.06</td><td>212.310</td><td>42</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 151.33</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.09 22:57:51</td><td>43</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.06</td><td>213.487</td><td>43</td><td>0.00</td><td>0.00</td><td>-45.31</td><td>10 106.02</td><td>sl 213.487</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.10 13:00:00</td><td>44</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.08</td><td>212.006</td><td>44</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 106.02</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.10 16:40:37</td><td>45</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.08</td><td>211.091</td><td>45</td><td>0.00</td><td>0.00</td><td>47.45</td><td>10 153.47</td><td>tp 211.097</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.10 17:00:00</td><td>46</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.07</td><td>211.152</td><td>46</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 153.47</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.11 03:00:33</td><td>47</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.07</td><td>210.062</td><td>47</td><td>0.00</td><td>-0.10</td><td>49.54</td><td>10 202.91</td><td>tp 210.070</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.16 10:00:00</td><td>48</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.12</td><td>209.223</td><td>48</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 202.91</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.17 03:55:47</td><td>49</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.12</td><td>208.588</td><td>49</td><td>0.00</td><td>0.02</td><td>-49.74</td><td>10 153.19</td><td>sl 208.588</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.17 10:00:00</td><td>50</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.1</td><td>207.632</td><td>50</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 153.19</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.18 09:45:25</td><td>51</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.1</td><td>208.406</td><td>51</td><td>0.00</td><td>-0.14</td><td>-50.37</td><td>10 102.68</td><td>sl 208.403</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.18 10:00:00</td><td>52</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.12</td><td>208.418</td><td>52</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 102.68</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.18 16:42:11</td><td>53</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.12</td><td>209.047</td><td>53</td><td>0.00</td><td>0.00</td><td>48.89</td><td>10 151.57</td><td>tp 209.047</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.18 17:00:00</td><td>54</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.11</td><td>208.977</td><td>54</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 151.57</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.19 13:35:18</td><td>55</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.11</td><td>208.315</td><td>55</td><td>0.00</td><td>0.06</td><td>-47.08</td><td>10 104.55</td><td>sl 208.319</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.19 14:00:00</td><td>56</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.08</td><td>208.208</td><td>56</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 104.55</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.20 09:58:01</td><td>57</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.08</td><td>209.090</td><td>57</td><td>0.00</td><td>-0.11</td><td>-45.38</td><td>10 059.06</td><td>sl 209.084</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.20 10:00:00</td><td>58</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.11</td><td>209.082</td><td>58</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 059.06</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.20 18:30:00</td><td>59</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.11</td><td>209.022</td><td>59</td><td>0.00</td><td>0.00</td><td>-4.26</td><td>10 054.80</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.24 10:00:00</td><td>60</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.09</td><td>210.394</td><td>60</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 054.80</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.25 10:43:43</td><td>61</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.09</td><td>211.213</td><td>61</td><td>0.00</td><td>0.02</td><td>47.20</td><td>10 102.02</td><td>tp 211.213</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.25 11:00:00</td><td>62</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.09</td><td>211.273</td><td>62</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 102.02</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.25 21:32:56</td><td>63</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.09</td><td>212.071</td><td>63</td><td>0.00</td><td>0.00</td><td>45.89</td><td>10 147.91</td><td>tp 212.071</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.02.26 11:00:00</td><td>64</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.12</td><td>210.979</td><td>64</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 147.91</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.02.26 19:49:30</td><td>65</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.12</td><td>210.351</td><td>65</td><td>0.00</td><td>0.00</td><td>48.19</td><td>10 196.10</td><td>tp 210.352</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.02 15:00:00</td><td>66</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.07</td><td>210.838</td><td>66</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 196.10</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.03 09:56:55</td><td>67</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.07</td><td>209.791</td><td>67</td><td>0.00</td><td>0.01</td><td>-46.59</td><td>10 149.52</td><td>sl 209.792</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.03 10:00:00</td><td>68</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.1</td><td>209.929</td><td>68</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 149.52</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.03 22:59:34</td><td>69</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.1</td><td>210.668</td><td>69</td><td>0.00</td><td>0.00</td><td>-46.87</td><td>10 102.65</td><td>sl 210.666</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.05 15:00:00</td><td>70</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.09</td><td>210.467</td><td>70</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 102.65</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.06 18:30:00</td><td>71</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.09</td><td>211.043</td><td>71</td><td>0.00</td><td>0.02</td><td>32.89</td><td>10 135.56</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.09 15:00:00</td><td>72</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.09</td><td>211.736</td><td>72</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 135.56</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.11 03:01:59</td><td>73</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.09</td><td>212.547</td><td>73</td><td>0.00</td><td>0.04</td><td>46.12</td><td>10 181.72</td><td>tp 212.546</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.11 17:00:00</td><td>74</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.11</td><td>213.016</td><td>74</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 181.72</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.13 08:36:12</td><td>75</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.11</td><td>212.302</td><td>75</td><td>0.00</td><td>0.08</td><td>-49.27</td><td>10 132.53</td><td>sl 212.305</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.13 09:00:00</td><td>76</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.13</td><td>212.297</td><td>76</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 132.53</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.13 09:51:02</td><td>77</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.13</td><td>211.712</td><td>77</td><td>0.00</td><td>0.00</td><td>47.71</td><td>10 180.24</td><td>tp 211.714</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.13 10:00:00</td><td>78</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.12</td><td>211.730</td><td>78</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 180.24</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.13 18:30:00</td><td>79</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.12</td><td>211.271</td><td>79</td><td>0.00</td><td>0.00</td><td>34.51</td><td>10 214.75</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.16 09:00:00</td><td>80</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.15</td><td>211.064</td><td>80</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 214.75</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.16 16:47:56</td><td>81</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.15</td><td>211.604</td><td>81</td><td>0.00</td><td>0.00</td><td>-50.89</td><td>10 163.86</td><td>sl 211.604</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.16 17:00:00</td><td>82</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>211.620</td><td>82</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 163.86</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.17 11:31:28</td><td>83</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>212.197</td><td>83</td><td>0.00</td><td>0.03</td><td>50.78</td><td>10 214.67</td><td>tp 212.194</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.17 12:00:00</td><td>84</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>212.218</td><td>84</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 214.67</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.19 09:02:12</td><td>85</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>211.670</td><td>85</td><td>0.00</td><td>0.11</td><td>-48.05</td><td>10 166.73</td><td>sl 211.671</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.19 10:00:00</td><td>86</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.11</td><td>211.197</td><td>86</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 166.73</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.19 21:06:19</td><td>87</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.11</td><td>211.928</td><td>87</td><td>0.00</td><td>0.00</td><td>-51.03</td><td>10 115.70</td><td>sl 211.928</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.20 10:00:00</td><td>88</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.13</td><td>212.547</td><td>88</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 115.70</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.20 16:20:41</td><td>89</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.13</td><td>211.967</td><td>89</td><td>0.00</td><td>0.00</td><td>-47.37</td><td>10 068.33</td><td>sl 211.968</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.23 12:00:00</td><td>90</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.09</td><td>211.701</td><td>90</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 068.33</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.23 13:05:56</td><td>91</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.09</td><td>212.563</td><td>91</td><td>0.00</td><td>0.00</td><td>-48.84</td><td>10 019.49</td><td>sl 212.563</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.27 14:00:00</td><td>92</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.16</td><td>212.336</td><td>92</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 019.49</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.27 16:11:46</td><td>93</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.16</td><td>212.843</td><td>93</td><td>0.00</td><td>0.00</td><td>-50.74</td><td>9 968.75</td><td>sl 212.835</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.30 11:00:00</td><td>94</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.13</td><td>211.628</td><td>94</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 968.75</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.30 15:00:48</td><td>95</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.13</td><td>211.028</td><td>95</td><td>0.00</td><td>0.00</td><td>48.90</td><td>10 017.65</td><td>tp 211.032</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.03.30 16:00:00</td><td>96</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.12</td><td>210.812</td><td>96</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 017.65</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.03.31 17:56:16</td><td>97</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.12</td><td>210.182</td><td>97</td><td>0.00</td><td>-0.17</td><td>47.46</td><td>10 064.94</td><td>tp 210.184</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.03 09:00:00</td><td>98</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.19</td><td>211.269</td><td>98</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 064.94</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.03 15:30:01</td><td>99</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.19</td><td>210.822</td><td>99</td><td>0.00</td><td>0.00</td><td>-53.21</td><td>10 011.73</td><td>sl 210.847</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.06 11:00:00</td><td>100</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.13</td><td>211.247</td><td>100</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 011.73</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.07 11:55:19</td><td>101</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.13</td><td>211.847</td><td>101</td><td>0.00</td><td>0.02</td><td>48.89</td><td>10 060.64</td><td>tp 211.846</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.07 12:00:00</td><td>102</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.17</td><td>211.861</td><td>102</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 060.64</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.08 01:00:25</td><td>103</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.17</td><td>212.318</td><td>103</td><td>0.00</td><td>0.03</td><td>48.70</td><td>10 109.37</td><td>tp 212.308</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.08 14:00:00</td><td>104</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>212.958</td><td>104</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 109.37</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.09 18:32:44</td><td>105</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>213.753</td><td>105</td><td>0.00</td><td>0.06</td><td>49.97</td><td>10 159.40</td><td>tp 213.749</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.10 13:00:00</td><td>106</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.21</td><td>214.001</td><td>106</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 159.40</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.10 16:29:21</td><td>107</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.21</td><td>214.382</td><td>107</td><td>0.00</td><td>0.00</td><td>50.29</td><td>10 209.69</td><td>tp 214.382</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.10 17:00:00</td><td>108</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>214.293</td><td>108</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 209.69</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.10 18:30:00</td><td>109</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>214.359</td><td>109</td><td>0.00</td><td>0.00</td><td>8.30</td><td>10 217.99</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.14 15:00:00</td><td>110</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.15</td><td>215.498</td><td>110</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 217.99</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.17 16:33:30</td><td>111</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.15</td><td>214.982</td><td>111</td><td>0.00</td><td>0.14</td><td>-48.88</td><td>10 169.25</td><td>sl 214.982</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.17 17:00:00</td><td>112</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.14</td><td>214.724</td><td>112</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 169.25</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.17 17:39:50</td><td>113</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.14</td><td>214.151</td><td>113</td><td>0.00</td><td>0.00</td><td>50.86</td><td>10 220.11</td><td>tp 214.153</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.22 12:00:00</td><td>114</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.18</td><td>215.604</td><td>114</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 220.11</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.22 14:25:46</td><td>115</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.18</td><td>215.152</td><td>115</td><td>0.00</td><td>0.00</td><td>-51.09</td><td>10 169.02</td><td>sl 215.152</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.23 12:00:00</td><td>116</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.18</td><td>215.670</td><td>116</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 169.02</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.23 15:46:32</td><td>117</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.18</td><td>215.224</td><td>117</td><td>0.00</td><td>0.00</td><td>-50.31</td><td>10 118.71</td><td>sl 215.224</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.27 14:00:00</td><td>118</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>215.824</td><td>118</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 118.71</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.28 06:04:03</td><td>119</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>215.392</td><td>119</td><td>0.00</td><td>0.04</td><td>-54.25</td><td>10 064.50</td><td>sl 215.440</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.29 14:00:00</td><td>120</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.22</td><td>215.867</td><td>120</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 064.50</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.29 18:45:18</td><td>121</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.22</td><td>216.233</td><td>121</td><td>0.00</td><td>0.00</td><td>50.26</td><td>10 114.76</td><td>tp 216.232</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.30 10:00:00</td><td>122</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.16</td><td>216.408</td><td>122</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 114.76</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.30 10:57:03</td><td>123</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.16</td><td>215.918</td><td>123</td><td>0.00</td><td>0.00</td><td>-48.98</td><td>10 065.78</td><td>sl 215.923</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.30 12:00:00</td><td>124</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.1</td><td>215.192</td><td>124</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 065.78</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.30 13:29:36</td><td>125</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.1</td><td>214.415</td><td>125</td><td>0.00</td><td>0.00</td><td>48.96</td><td>10 114.74</td><td>tp 214.416</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.04.30 14:00:00</td><td>126</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.06</td><td>212.625</td><td>126</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 114.74</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.04.30 14:36:53</td><td>127</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.06</td><td>211.328</td><td>127</td><td>0.00</td><td>0.00</td><td>49.83</td><td>10 164.57</td><td>tp 211.336</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.05 13:00:00</td><td>128</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>213.311</td><td>128</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 164.57</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.05 16:51:05</td><td>129</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>213.850</td><td>129</td><td>0.00</td><td>0.00</td><td>47.84</td><td>10 212.41</td><td>tp 213.845</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.05 17:00:00</td><td>130</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>213.849</td><td>130</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 212.41</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.06 07:27:50</td><td>131</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>213.263</td><td>131</td><td>0.00</td><td>0.03</td><td>-52.21</td><td>10 160.23</td><td>sl 213.275</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.07 11:00:00</td><td>132</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.15</td><td>212.848</td><td>132</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 160.23</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.08 12:08:34</td><td>133</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.15</td><td>213.367</td><td>133</td><td>0.00</td><td>0.03</td><td>49.69</td><td>10 209.95</td><td>tp 213.367</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.11 12:00:00</td><td>134</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>213.773</td><td>134</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 209.95</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.12 08:55:59</td><td>135</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>213.012</td><td>135</td><td>0.00</td><td>0.02</td><td>-48.50</td><td>10 161.47</td><td>sl 213.018</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.13 09:00:00</td><td>136</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>213.648</td><td>136</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 161.47</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.13 12:46:36</td><td>137</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>213.255</td><td>137</td><td>0.00</td><td>0.00</td><td>-49.78</td><td>10 111.69</td><td>sl 213.257</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.13 16:00:00</td><td>138</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.15</td><td>212.933</td><td>138</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 111.69</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.13 18:35:58</td><td>139</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.15</td><td>213.456</td><td>139</td><td>0.00</td><td>0.00</td><td>-49.71</td><td>10 061.98</td><td>sl 213.453</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.15 09:00:00</td><td>140</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.13</td><td>211.622</td><td>140</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 061.98</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.15 18:30:00</td><td>141</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.13</td><td>211.402</td><td>141</td><td>0.00</td><td>0.00</td><td>18.02</td><td>10 080.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.18 10:00:00</td><td>142</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>212.223</td><td>142</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 080.00</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.18 17:18:30</td><td>143</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>212.767</td><td>143</td><td>0.00</td><td>0.00</td><td>47.95</td><td>10 127.95</td><td>tp 212.766</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.21 10:00:00</td><td>144</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.26</td><td>213.698</td><td>144</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 127.95</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.21 10:25:52</td><td>145</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.26</td><td>213.387</td><td>145</td><td>0.00</td><td>0.00</td><td>-50.84</td><td>10 077.11</td><td>sl 213.392</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.22 17:00:00</td><td>146</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.21</td><td>213.776</td><td>146</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 077.11</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.22 18:30:00</td><td>147</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.21</td><td>213.828</td><td>147</td><td>0.00</td><td>0.00</td><td>6.86</td><td>10 083.97</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.25 11:00:00</td><td>148</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.19</td><td>214.379</td><td>148</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 083.97</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.28 00:00:30</td><td>149</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.19</td><td>213.945</td><td>149</td><td>0.00</td><td>0.19</td><td>-51.70</td><td>10 032.46</td><td>sl 213.975</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.05.29 12:00:00</td><td>150</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.24</td><td>213.636</td><td>150</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 032.46</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.05.29 15:59:07</td><td>151</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.24</td><td>213.958</td><td>151</td><td>0.00</td><td>0.00</td><td>-48.52</td><td>9 983.94</td><td>sl 213.956</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.01 09:00:00</td><td>152</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.21</td><td>214.695</td><td>152</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 983.94</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.01 16:49:29</td><td>153</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.21</td><td>214.332</td><td>153</td><td>0.00</td><td>0.00</td><td>-47.73</td><td>9 936.21</td><td>sl 214.333</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.02 10:00:00</td><td>154</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.23</td><td>215.266</td><td>154</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 936.21</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.03 09:24:09</td><td>155</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.23</td><td>214.923</td><td>155</td><td>0.00</td><td>0.04</td><td>-49.32</td><td>9 886.93</td><td>sl 214.923</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.03 11:00:00</td><td>156</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.19</td><td>214.892</td><td>156</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 886.93</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.03 11:31:16</td><td>157</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.19</td><td>214.479</td><td>157</td><td>0.00</td><td>0.00</td><td>49.22</td><td>9 936.15</td><td>tp 214.488</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.04 15:00:00</td><td>158</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.19</td><td>215.036</td><td>158</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 936.15</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.05 00:00:58</td><td>159</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.19</td><td>214.581</td><td>159</td><td>0.00</td><td>0.04</td><td>-54.05</td><td>9 882.14</td><td>sl 214.622</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.05 12:00:00</td><td>160</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.24</td><td>215.225</td><td>160</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 882.14</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.05 13:29:22</td><td>161</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.24</td><td>215.546</td><td>161</td><td>0.00</td><td>0.00</td><td>48.17</td><td>9 930.31</td><td>tp 215.546</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.05 14:00:00</td><td>162</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>215.478</td><td>162</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 930.31</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.05 15:30:10</td><td>163</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>215.093</td><td>163</td><td>0.00</td><td>0.00</td><td>-48.13</td><td>9 882.18</td><td>sl 215.093</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.05 17:00:00</td><td>164</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.14</td><td>214.570</td><td>164</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 882.18</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.05 18:30:00</td><td>165</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.14</td><td>214.366</td><td>165</td><td>0.00</td><td>0.00</td><td>17.82</td><td>9 900.00</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.08 12:00:00</td><td>166</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.09</td><td>213.172</td><td>166</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 900.00</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.09 07:27:58</td><td>167</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.09</td><td>213.967</td><td>167</td><td>0.00</td><td>-0.12</td><td>-44.65</td><td>9 855.23</td><td>sl 213.967</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.09 11:00:00</td><td>168</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.21</td><td>214.152</td><td>168</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 855.23</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.09 13:16:54</td><td>169</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.21</td><td>214.528</td><td>169</td><td>0.00</td><td>0.00</td><td>49.29</td><td>9 904.52</td><td>tp 214.526</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.09 14:00:00</td><td>170</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.19</td><td>214.563</td><td>170</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 904.52</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.10 12:50:19</td><td>171</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.19</td><td>214.979</td><td>171</td><td>0.00</td><td>0.04</td><td>49.26</td><td>9 953.82</td><td>tp 214.979</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.10 13:00:00</td><td>172</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.16</td><td>214.958</td><td>172</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 953.82</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.11 00:00:31</td><td>173</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.16</td><td>214.468</td><td>173</td><td>0.00</td><td>0.09</td><td>-48.86</td><td>9 905.05</td><td>sl 214.479</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.16 14:00:00</td><td>174</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.16</td><td>215.284</td><td>174</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 905.05</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.17 11:41:43</td><td>175</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.16</td><td>214.797</td><td>175</td><td>0.00</td><td>0.03</td><td>-48.66</td><td>9 856.42</td><td>sl 214.797</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.17 17:00:00</td><td>176</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.2</td><td>214.758</td><td>176</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 856.42</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.17 21:00:26</td><td>177</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.2</td><td>214.367</td><td>177</td><td>0.00</td><td>0.00</td><td>48.75</td><td>9 905.17</td><td>tp 214.373</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.18 12:00:00</td><td>178</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.1</td><td>212.948</td><td>178</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 905.17</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.19 18:30:00</td><td>179</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.1</td><td>213.337</td><td>179</td><td>0.00</td><td>-0.14</td><td>-24.12</td><td>9 880.91</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.22 13:00:00</td><td>180</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.09</td><td>213.967</td><td>180</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 880.91</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.23 18:30:57</td><td>181</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.09</td><td>213.157</td><td>181</td><td>0.00</td><td>0.02</td><td>-45.13</td><td>9 835.80</td><td>sl 213.157</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.24 14:00:00</td><td>182</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.12</td><td>212.712</td><td>182</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 835.80</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.25 10:04:20</td><td>183</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.12</td><td>213.329</td><td>183</td><td>0.00</td><td>-0.49</td><td>-45.74</td><td>9 789.57</td><td>sl 213.329</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.25 11:00:00</td><td>184</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>213.352</td><td>184</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 789.57</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.25 14:51:51</td><td>185</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>212.956</td><td>185</td><td>0.00</td><td>0.00</td><td>-48.94</td><td>9 740.63</td><td>sl 212.958</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.26 17:00:00</td><td>186</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>213.767</td><td>186</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 740.63</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.26 18:30:00</td><td>187</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>213.644</td><td>187</td><td>0.00</td><td>0.00</td><td>-10.65</td><td>9 729.98</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.29 10:00:00</td><td>188</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.19</td><td>213.988</td><td>188</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 729.98</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.29 16:26:30</td><td>189</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.19</td><td>214.402</td><td>189</td><td>0.00</td><td>0.00</td><td>48.58</td><td>9 778.56</td><td>tp 214.402</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.06.29 17:00:00</td><td>190</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.16</td><td>214.381</td><td>190</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 778.56</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.06.30 03:52:06</td><td>191</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.16</td><td>214.861</td><td>191</td><td>0.00</td><td>0.03</td><td>47.34</td><td>9 825.93</td><td>tp 214.848</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.06 09:00:00</td><td>192</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>216.163</td><td>192</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 825.93</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.06 13:17:24</td><td>193</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>216.550</td><td>193</td><td>0.00</td><td>0.00</td><td>47.69</td><td>9 873.62</td><td>tp 216.549</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.06 16:00:00</td><td>194</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.17</td><td>216.681</td><td>194</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 873.62</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.06 21:46:58</td><td>195</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.17</td><td>217.150</td><td>195</td><td>0.00</td><td>0.00</td><td>49.18</td><td>9 922.80</td><td>tp 217.144</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.08 17:00:00</td><td>196</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>217.337</td><td>196</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 922.80</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.09 09:24:28</td><td>197</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>217.892</td><td>197</td><td>0.00</td><td>0.08</td><td>47.88</td><td>9 970.76</td><td>tp 217.892</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.09 10:00:00</td><td>198</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.21</td><td>217.895</td><td>198</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 970.76</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.09 14:29:05</td><td>199</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.21</td><td>217.523</td><td>199</td><td>0.00</td><td>0.00</td><td>-48.08</td><td>9 922.68</td><td>sl 217.524</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.10 12:00:00</td><td>200</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.13</td><td>216.817</td><td>200</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 922.68</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.10 18:30:00</td><td>201</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.13</td><td>216.768</td><td>201</td><td>0.00</td><td>0.00</td><td>3.94</td><td>9 926.62</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.15 09:00:00</td><td>202</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.19</td><td>217.526</td><td>202</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 926.62</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.15 16:45:49</td><td>203</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.19</td><td>217.935</td><td>203</td><td>0.00</td><td>0.00</td><td>47.90</td><td>9 974.52</td><td>tp 217.934</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.15 17:00:00</td><td>204</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.16</td><td>218.034</td><td>204</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 974.52</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.15 17:50:20</td><td>205</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.16</td><td>218.519</td><td>205</td><td>0.00</td><td>0.00</td><td>47.86</td><td>10 022.38</td><td>tp 218.519</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.17 11:00:00</td><td>206</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.2</td><td>218.392</td><td>206</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 022.38</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.17 18:30:00</td><td>207</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.2</td><td>218.438</td><td>207</td><td>0.00</td><td>0.00</td><td>-5.67</td><td>10 016.71</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.20 09:00:00</td><td>208</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>218.666</td><td>208</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 016.71</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.20 18:00:28</td><td>209</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>218.266</td><td>209</td><td>0.00</td><td>0.00</td><td>-49.22</td><td>9 967.49</td><td>sl 218.266</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.21 16:00:00</td><td>210</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.17</td><td>217.864</td><td>210</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 967.49</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.21 21:06:13</td><td>211</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.17</td><td>218.327</td><td>211</td><td>0.00</td><td>0.00</td><td>-48.22</td><td>9 919.27</td><td>sl 218.320</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.23 17:00:00</td><td>212</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.16</td><td>218.543</td><td>212</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 919.27</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.23 18:22:00</td><td>213</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.16</td><td>218.059</td><td>213</td><td>0.00</td><td>0.00</td><td>-47.26</td><td>9 872.01</td><td>sl 218.059</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.27 14:00:00</td><td>214</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.18</td><td>217.880</td><td>214</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 872.01</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.29 07:24:51</td><td>215</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.18</td><td>217.430</td><td>215</td><td>0.00</td><td>-0.48</td><td>49.54</td><td>9 921.07</td><td>tp 217.432</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.30 12:00:00</td><td>216</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.17</td><td>218.577</td><td>216</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 921.07</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.30 13:15:49</td><td>217</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.17</td><td>218.095</td><td>217</td><td>0.00</td><td>0.00</td><td>-50.31</td><td>9 870.76</td><td>sl 218.100</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.07.30 17:00:00</td><td>218</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.06</td><td>214.510</td><td>218</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 870.76</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.07.30 17:15:45</td><td>219</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.06</td><td>213.260</td><td>219</td><td>0.00</td><td>0.00</td><td>47.28</td><td>9 918.04</td><td>tp 213.260</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.04 11:00:00</td><td>220</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>212.049</td><td>220</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 918.04</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.06 17:06:00</td><td>221</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>212.817</td><td>221</td><td>0.00</td><td>0.08</td><td>48.63</td><td>9 966.75</td><td>tp 212.817</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.07 14:00:00</td><td>222</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.2</td><td>212.722</td><td>222</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 966.75</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.07 15:34:17</td><td>223</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.2</td><td>212.339</td><td>223</td><td>0.00</td><td>0.00</td><td>48.66</td><td>10 015.41</td><td>tp 212.343</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.07 16:00:00</td><td>224</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.12</td><td>212.427</td><td>224</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 015.41</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.07 18:30:00</td><td>225</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.12</td><td>212.823</td><td>225</td><td>0.00</td><td>0.00</td><td>-30.13</td><td>9 985.28</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.10 09:00:00</td><td>226</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>213.669</td><td>226</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 985.28</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.10 11:54:00</td><td>227</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>214.223</td><td>227</td><td>0.00</td><td>0.00</td><td>48.88</td><td>10 034.16</td><td>tp 214.222</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.10 12:00:00</td><td>228</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.13</td><td>214.253</td><td>228</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 034.16</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.10 17:07:49</td><td>229</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.13</td><td>214.849</td><td>229</td><td>0.00</td><td>0.00</td><td>48.74</td><td>10 082.90</td><td>tp 214.844</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.14 12:00:00</td><td>230</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.27</td><td>215.261</td><td>230</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 082.90</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.14 15:30:05</td><td>231</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.27</td><td>214.961</td><td>231</td><td>0.00</td><td>0.00</td><td>-51.06</td><td>10 031.84</td><td>sl 214.968</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.17 16:00:00</td><td>232</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.21</td><td>215.953</td><td>232</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 031.84</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.19 15:22:34</td><td>233</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.21</td><td>215.577</td><td>233</td><td>0.00</td><td>0.08</td><td>-49.68</td><td>9 982.24</td><td>sl 215.579</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.19 16:00:00</td><td>234</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.15</td><td>215.603</td><td>234</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 982.24</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.20 01:02:00</td><td>235</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.15</td><td>215.102</td><td>235</td><td>0.00</td><td>-0.63</td><td>47.55</td><td>10 029.16</td><td>tp 215.102</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.20 12:00:00</td><td>236</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.14</td><td>216.121</td><td>236</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 029.16</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.20 18:51:51</td><td>237</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.14</td><td>216.683</td><td>237</td><td>0.00</td><td>0.00</td><td>49.51</td><td>10 078.67</td><td>tp 216.682</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.25 11:00:00</td><td>238</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>217.467</td><td>238</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 078.67</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.25 15:01:07</td><td>239</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>217.068</td><td>239</td><td>0.00</td><td>0.00</td><td>-50.12</td><td>10 028.55</td><td>sl 217.068</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.26 13:00:00</td><td>240</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.21</td><td>216.653</td><td>240</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 028.55</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.27 03:54:42</td><td>241</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.21</td><td>216.277</td><td>241</td><td>0.00</td><td>-0.87</td><td>49.62</td><td>10 077.30</td><td>tp 216.277</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.28 13:00:00</td><td>242</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.26</td><td>216.864</td><td>242</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 077.30</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.28 17:02:31</td><td>243</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.26</td><td>216.557</td><td>243</td><td>0.00</td><td>0.00</td><td>-49.99</td><td>10 027.31</td><td>sl 216.558</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.08.31 11:00:00</td><td>244</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.19</td><td>216.166</td><td>244</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 027.31</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.08.31 17:53:06</td><td>245</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.19</td><td>216.575</td><td>245</td><td>0.00</td><td>0.00</td><td>-48.66</td><td>9 978.65</td><td>sl 216.568</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.01 13:00:00</td><td>246</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.22</td><td>216.707</td><td>246</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 978.65</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 00:00:04</td><td>247</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.22</td><td>216.336</td><td>247</td><td>0.00</td><td>0.04</td><td>-50.96</td><td>9 927.73</td><td>sl 216.359</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 09:00:00</td><td>248</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.21</td><td>215.802</td><td>248</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 927.73</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 09:09:41</td><td>249</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.21</td><td>215.438</td><td>249</td><td>0.00</td><td>0.00</td><td>47.91</td><td>9 975.64</td><td>tp 215.438</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 10:00:00</td><td>250</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.18</td><td>215.336</td><td>250</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 975.64</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 10:57:56</td><td>251</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.18</td><td>215.766</td><td>251</td><td>0.00</td><td>0.00</td><td>-48.46</td><td>9 927.18</td><td>sl 215.766</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.02 16:00:00</td><td>252</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.12</td><td>215.049</td><td>252</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 927.18</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.02 16:26:29</td><td>253</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.12</td><td>214.398</td><td>253</td><td>0.00</td><td>0.00</td><td>49.19</td><td>9 976.37</td><td>tp 214.432</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.03 09:00:00</td><td>254</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.09</td><td>212.313</td><td>254</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 976.37</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.03 10:06:25</td><td>255</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.09</td><td>211.463</td><td>255</td><td>0.00</td><td>0.00</td><td>48.84</td><td>10 025.21</td><td>tp 211.464</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.03 15:00:00</td><td>256</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.05</td><td>210.633</td><td>256</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 025.21</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.04 18:30:00</td><td>257</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.05</td><td>211.007</td><td>257</td><td>0.00</td><td>-0.07</td><td>-11.98</td><td>10 013.16</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.07 12:00:00</td><td>258</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.07</td><td>209.078</td><td>258</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 013.16</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.08 03:16:48</td><td>259</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.07</td><td>208.083</td><td>259</td><td>0.00</td><td>-0.10</td><td>45.33</td><td>10 058.39</td><td>tp 208.083</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.10 14:00:00</td><td>260</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>208.613</td><td>260</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 058.39</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.11 14:02:04</td><td>261</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>207.894</td><td>261</td><td>0.00</td><td>0.02</td><td>-46.71</td><td>10 011.70</td><td>sl 207.894</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.11 16:00:00</td><td>262</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.08</td><td>207.548</td><td>262</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 011.70</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.11 18:30:00</td><td>263</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.08</td><td>207.706</td><td>263</td><td>0.00</td><td>0.00</td><td>-8.23</td><td>10 003.47</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.14 12:00:00</td><td>264</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>208.401</td><td>264</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 003.47</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.15 16:34:10</td><td>265</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>209.149</td><td>265</td><td>0.00</td><td>0.02</td><td>48.22</td><td>10 051.71</td><td>tp 209.149</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.15 17:00:00</td><td>266</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.12</td><td>209.126</td><td>266</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 051.71</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.16 18:45:09</td><td>267</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.12</td><td>208.514</td><td>267</td><td>0.00</td><td>0.02</td><td>-47.35</td><td>10 004.38</td><td>sl 208.515</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.18 11:00:00</td><td>268</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.07</td><td>210.542</td><td>268</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 004.38</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.18 18:30:00</td><td>269</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.07</td><td>209.931</td><td>269</td><td>0.00</td><td>0.00</td><td>-27.25</td><td>9 977.13</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.21 15:00:00</td><td>270</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.12</td><td>210.592</td><td>270</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 977.13</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.22 11:41:29</td><td>271</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.12</td><td>209.966</td><td>271</td><td>0.00</td><td>0.02</td><td>-47.76</td><td>9 929.39</td><td>sl 209.986</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.22 12:00:00</td><td>272</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.13</td><td>209.935</td><td>272</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 929.39</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.24 03:25:30</td><td>273</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.13</td><td>209.343</td><td>273</td><td>0.00</td><td>-0.72</td><td>48.65</td><td>9 977.32</td><td>tp 209.343</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.24 13:00:00</td><td>274</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.1</td><td>210.028</td><td>274</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 977.32</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 06:46:27</td><td>275</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.1</td><td>209.242</td><td>275</td><td>0.00</td><td>0.02</td><td>-49.63</td><td>9 927.71</td><td>sl 209.242</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.25 17:00:00</td><td>276</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.08</td><td>208.122</td><td>276</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 927.71</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.09.25 18:30:00</td><td>277</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.08</td><td>208.370</td><td>277</td><td>0.00</td><td>0.00</td><td>-12.61</td><td>9 915.10</td><td></td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.09.30 12:00:00</td><td>278</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.09</td><td>208.384</td><td>278</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 915.10</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.01 03:11:04</td><td>279</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.09</td><td>209.185</td><td>279</td><td>0.00</td><td>0.05</td><td>45.70</td><td>9 960.85</td><td>tp 209.184</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.05 15:00:00</td><td>280</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.09</td><td>209.277</td><td>280</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 960.85</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.07 03:00:49</td><td>281</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.09</td><td>210.087</td><td>281</td><td>0.00</td><td>0.04</td><td>46.04</td><td>10 006.93</td><td>tp 210.087</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.07 11:00:00</td><td>282</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.14</td><td>209.298</td><td>282</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 006.93</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.07 15:47:28</td><td>283</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.14</td><td>208.767</td><td>283</td><td>0.00</td><td>0.00</td><td>46.99</td><td>10 053.92</td><td>tp 208.767</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.07 16:00:00</td><td>284</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.11</td><td>208.873</td><td>284</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 053.92</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.09 10:19:38</td><td>285</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.11</td><td>209.595</td><td>285</td><td>0.00</td><td>-0.61</td><td>-50.19</td><td>10 003.12</td><td>sl 209.595</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.09 11:00:00</td><td>286</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.15</td><td>209.729</td><td>286</td><td>0.00</td><td>0.00</td><td>0.00</td><td>10 003.12</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.09 15:09:31</td><td>287</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.15</td><td>209.205</td><td>287</td><td>0.00</td><td>0.00</td><td>-49.67</td><td>9 953.45</td><td>sl 209.205</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.12 10:00:00</td><td>288</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.2</td><td>209.901</td><td>288</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 953.45</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.12 19:32:24</td><td>289</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.2</td><td>209.523</td><td>289</td><td>0.00</td><td>0.00</td><td>-47.64</td><td>9 905.81</td><td>sl 209.523</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.13 12:00:00</td><td>290</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.15</td><td>208.942</td><td>290</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 905.81</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.13 13:31:14</td><td>291</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.15</td><td>209.457</td><td>291</td><td>0.00</td><td>0.00</td><td>-48.84</td><td>9 856.97</td><td>sl 209.457</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.13 17:00:00</td><td>292</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.12</td><td>209.741</td><td>292</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 856.97</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.14 17:41:47</td><td>293</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.12</td><td>209.099</td><td>293</td><td>0.00</td><td>0.02</td><td>-48.51</td><td>9 808.48</td><td>sl 209.099</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.16 10:00:00</td><td>294</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.16</td><td>210.216</td><td>294</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 808.48</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.16 13:26:14</td><td>295</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.16</td><td>210.688</td><td>295</td><td>0.00</td><td>0.00</td><td>47.84</td><td>9 856.32</td><td>tp 210.688</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.19 15:00:00</td><td>296</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.15</td><td>211.012</td><td>296</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 856.32</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.20 16:46:48</td><td>297</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.15</td><td>211.531</td><td>297</td><td>0.00</td><td>0.03</td><td>49.30</td><td>9 905.65</td><td>tp 211.531</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.20 17:00:00</td><td>298</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.13</td><td>211.597</td><td>298</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 905.65</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.22 08:43:59</td><td>299</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.13</td><td>210.995</td><td>299</td><td>0.00</td><td>0.09</td><td>-49.69</td><td>9 856.05</td><td>sl 211.000</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.22 09:00:00</td><td>300</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.14</td><td>210.909</td><td>300</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 856.05</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.22 10:10:58</td><td>301</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.14</td><td>210.379</td><td>301</td><td>0.00</td><td>0.00</td><td>47.29</td><td>9 903.34</td><td>tp 210.379</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.22 13:00:00</td><td>302</td><td>GBPJPY</td><td>sell</td><td>in</td><td>0.09</td><td>210.026</td><td>302</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 903.34</td><td>GDR SELL</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.23 16:15:28</td><td>303</td><td>GBPJPY</td><td>buy</td><td>out</td><td>0.09</td><td>209.198</td><td>303</td><td>0.00</td><td>-0.13</td><td>47.65</td><td>9 950.86</td><td>tp 209.200</td></tr>
+   <tr bgcolor="#F7F7F7" align=right><td>2026.10.29 17:00:00</td><td>304</td><td>GBPJPY</td><td>buy</td><td>in</td><td>0.12</td><td>210.839</td><td>304</td><td>0.00</td><td>0.00</td><td>0.00</td><td>9 950.86</td><td>GDR BUY</td></tr>
+   <tr bgcolor="#FFFFFF" align=right><td>2026.10.30 18:30:00</td><td>305</td><td>GBPJPY</td><td>sell</td><td>out</td><td>0.12</td><td>211.020</td><td>305</td><td>0.00</td><td>0.02</td><td>13.79</td><td>9 964.67</td><td></td></tr>
+   <tr align="right">
+      <td nowrap colspan="8" style="height: 30px"></td>
+      <td nowrap><b>0.00</b></td>
+      <td nowrap><b>-3.17</b></td>
+      <td nowrap><b>-32.16</b></td>
+      <td nowrap><b>9 964.67</b></td>
+      <td nowrap></td>
+   </tr>
+   <tr>
+      <td nowrap style="height: 10px"></td>
+   </tr>
+</table>
+</div>
+</body>
+</html>
